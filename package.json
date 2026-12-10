@@ -28,6 +28,7 @@
     "@types/react-dom": "^19.3.0",
     "electron": "^45.6.2",
     "esbuild": "^0.28.2",
+    "prettier": "^3.10.2",
     "tailwindcss": "^4.3.5",
     "typescript": "^7.0.2"
   }
